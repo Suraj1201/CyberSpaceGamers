@@ -1,0 +1,227 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+/* Brand text slightly tighter/nicer */
+.navbar-brand span {
+    letter-spacing: .3px;
+}
+
+/* Optional: make focused inputs/buttons look clean with Bootstrap 5 */
+.form-control:focus, .btn:focus, .btn:active, .btn-check:focus + .btn {
+    box-shadow: 0 0 0 .2rem rgba(13,110,253,.25);
+}
+/* ===== Cyber Space Gamers theme ===== */
+:root {
+    --csg-bg: #0c1633; /* deep navy */
+    --csg-bg-2: #0f1d44; /* slightly lighter */
+    --csg-text: #e9eef9; /* off-white */
+    --csg-muted: #9bb0d3; /* muted text */
+    --csg-accent: #1f6feb; /* primary blue */
+    --csg-accent-2: #4ea1ff; /* hover/secondary */
+}
+
+/* Navbar + page base */
+.navbar-dark.bg-dark {
+    background-color: var(--csg-bg) !important;
+}
+
+body {
+    background: linear-gradient(180deg, var(--csg-bg) 0%, var(--csg-bg-2) 100%);
+    color: var(--csg-text);
+}
+
+a, .nav-link {
+    color: var(--csg-text);
+}
+
+    .nav-link:hover {
+        color: var(--csg-accent-2);
+    }
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--csg-accent);
+    border-color: var(--csg-accent);
+}
+
+    .btn-primary:hover {
+        background-color: var(--csg-accent-2);
+        border-color: var(--csg-accent-2);
+    }
+
+.btn-warning {
+    background: #ffc107;
+    color: #111;
+}
+
+/* Footer */
+.csg-footer {
+    background: #0a132b;
+    border-top: 1px solid rgba(255,255,255,.08);
+}
+
+.csg-foot-h {
+    color: var(--csg-text);
+    font-weight: 600;
+    margin-bottom: .5rem;
+}
+
+.csg-foot-link {
+    color: var(--csg-muted);
+    text-decoration: none;
+}
+
+    .csg-foot-link:hover {
+        color: var(--csg-accent-2);
+        text-decoration: underline;
+    }
+
+/* Optional: hero area (for later on Index) */
+.csg-hero {
+    background: #0b1430;
+    border: 1px solid rgba(255,255,255,.06);
+}
+/* --- Landing hero styling --- */
+.csg-hero-landing {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.04));
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(2px);
+}
+/* --- Landing hero --- */
+.csg-hero-landing {
+    background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.04));
+    border: 1px solid rgba(255,255,255,.08);
+    backdrop-filter: blur(2px);
+}
+
+    .csg-hero-landing h1 {
+        letter-spacing: .4px;
+    }
+
+    /* Banner image */
+    .csg-banner,
+    .csg-hero-landing + .row img, img[src*="hero.jpg"] {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 1rem;
+        border: 1px solid rgba(255,255,255,.08);
+        box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+
+/* Spacing on small screens */
+@media (max-width: 576px) {
+    .csg-hero-landing {
+        padding: 1.5rem !important;
+    }
+
+        .csg-hero-landing h1 {
+            font-size: 1.9rem;
+        }
+}
+/* Product cards */
+.product-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .product-card .card-img-top {
+        height: 150px;
+    }
+}
+
+@media (min-width: 992px) {
+    .product-card .card-img-top {
+        height: 220px;
+    }
+}
+
+.product-card .card-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 2.4em; /* keeps heights aligned */
+}
+
+.product-card .bi-star-fill {
+    color: #f0ad4e;
+}
+/* Navbar link hover/active */
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: var(--csg-accent-2) !important;
+}
+
+/* Genre list active/hover */
+.list-group-item.active {
+    background: var(--csg-accent);
+    border-color: var(--csg-accent);
+}
+
+.list-group-item-action:hover {
+    background: rgba(255,255,255,.06);
+}
+
+/* Buttons polish */
+.btn-primary {
+    background-color: var(--csg-accent);
+    border-color: var(--csg-accent);
+}
+
+    .btn-primary:hover {
+        background-color: var(--csg-accent-2);
+        border-color: var(--csg-accent-2);
+    }
+.visually-hidden-focusable {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+    .visually-hidden-focusable:focus {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: .5rem .75rem;
+        background: #fff;
+        color: #000;
+        border-radius: .25rem;
+        z-index: 1080;
+    }
+/* Keep focus visible for keyboard users */
+:focus-visible {
+    outline: 3px solid #6ec1ff;
+    outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+/* Footer should behave normally, not overlay content */
+footer.footer {
+    position: static !important;
+    height: auto !important;
+}
+
+body {
+    margin-bottom: 0 !important;
+}

@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["ActiveNav"] = "Home";
+}
+
+<section class="container">
+    <div class="p-5 p-md-5 mb-5 text-center rounded-4 shadow csg-hero-landing">
+        <img src="~/img/csg-logo.png" alt="Cyber Space Gamers" style="height:64px;width:auto;" class="mb-3" />
+        <h1 class="display-4 fw-bold">Cyber Space Gamers</h1>
+        <p class="lead mb-4">Level up your collection — great games, great prices.</p>
+
+        <div class="d-flex flex-column flex-sm-row gap-2 justify-content-center">
+            <a class="btn btn-primary btn-lg px-4" asp-controller="Products" asp-action="Index">
+                Browse Products
+            </a>
+            <a class="btn btn-outline-light btn-lg px-4" asp-controller="Category" asp-action="Index">
+                Explore Categories
+            </a>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12">
+            <img src="~/img/hero.jpg" alt="Promotional banner for Cyber Space Gamers" class="img-fluid rounded-4 shadow-lg">
+        </div>
+    </div>
+</section>
